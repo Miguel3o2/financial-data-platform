@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: daily_movers
+    description: "All stocks ranked by daily percentage price movement"
+    columns:
+      - name: symbol
+        tests: [not_null, unique]
+      - name: current_price
+        tests: [not_null]
+      - name: pct_change
+        tests: [not_null]
+      - name: movement_category
+        tests:
+          - accepted_values:
+              values: ['strong gainer', 'gainer', 'flat', 'loser', 'strong loser']
+
+  - name: sector_performance
+    description: "Aggregated daily performance metrics by sector"
+    columns:
+      - name: sector
+        tests: [not_null, unique]
+      - name: sector_sentiment
+        tests:
+          - accepted_values:
+              values: ['bullish', 'bearish', 'neutral']
+
+  - name: price_analysis
+    description: "Per-stock price analysis with market cap and volume classification"
+    columns:
+      - name: symbol
+        tests: [not_null, unique]
+      - name: market_cap_tier
+        tests:
+          - accepted_values:
+              values: ['mega cap', 'large cap', 'mid cap', 'small cap']
+      - name: volume_category
+        tests:
+          - accepted_values:
+              values: ['very high volume', 'high volume', 'normal volume', 'low volume']

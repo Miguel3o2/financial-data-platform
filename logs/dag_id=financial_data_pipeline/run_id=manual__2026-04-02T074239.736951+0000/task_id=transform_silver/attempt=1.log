@@ -1,0 +1,44 @@
+[2026-04-02T07:43:25.907+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T07:43:25.948+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: financial_data_pipeline.transform_silver manual__2026-04-02T07:42:39.736951+00:00 [queued]>
+[2026-04-02T07:43:25.959+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: financial_data_pipeline.transform_silver manual__2026-04-02T07:42:39.736951+00:00 [queued]>
+[2026-04-02T07:43:25.961+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-04-02T07:43:25.978+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): transform_silver> on 2026-04-02 07:42:39.736951+00:00
+[2026-04-02T07:43:25.989+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=279) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T07:43:25.990+0000] {standard_task_runner.py:63} INFO - Started process 280 to run task
+[2026-04-02T07:43:25.989+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'financial_data_pipeline', 'transform_silver', 'manual__2026-04-02T07:42:39.736951+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/financial_pipeline.py', '--cfg-path', '/tmp/tmphgak0f6k']
+[2026-04-02T07:43:25.991+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask transform_silver
+[2026-04-02T07:43:26.073+0000] {task_command.py:426} INFO - Running <TaskInstance: financial_data_pipeline.transform_silver manual__2026-04-02T07:42:39.736951+00:00 [running]> on host 380a94fb49c5
+[2026-04-02T07:43:26.184+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineer' AIRFLOW_CTX_DAG_ID='financial_data_pipeline' AIRFLOW_CTX_TASK_ID='transform_silver' AIRFLOW_CTX_EXECUTION_DATE='2026-04-02T07:42:39.736951+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-04-02T07:42:39.736951+00:00'
+[2026-04-02T07:43:26.185+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T07:43:26.819+0000] {bronze_to_silver.py:118} INFO - === Silver Transformation Started ===
+[2026-04-02T07:43:28.213+0000] {bronze_to_silver.py:56} INFO -   Read 15 records from bronze/stocks/2026/04/02/064010.json
+[2026-04-02T07:43:28.619+0000] {bronze_to_silver.py:56} INFO -   Read 15 records from bronze/stocks/2026/04/02/071706.json
+[2026-04-02T07:43:28.929+0000] {bronze_to_silver.py:56} INFO -   Read 15 records from bronze/stocks/2026/04/02/074322.json
+[2026-04-02T07:43:28.930+0000] {bronze_to_silver.py:58} INFO -   Total raw records: 45
+[2026-04-02T07:43:29.601+0000] {bronze_to_silver.py:113} INFO -   Written 15 rows -> s3://financial-lakehouse-umar/silver/stocks/2026/04/02/stocks.parquet
+[2026-04-02T07:43:29.601+0000] {bronze_to_silver.py:124} INFO - === Silver Transformation Complete — 15 stocks ===
+[2026-04-02T07:43:29.602+0000] {logging_mixin.py:188} INFO - 
+── Silver Summary ──────────────────────────────
+[2026-04-02T07:43:29.608+0000] {logging_mixin.py:188} INFO - symbol                    company_name                 sector  current_price  pct_change
+    MA         Mastercard Incorporated     Financial Services        491.590     -0.0630
+    PG    The Procter & Gamble Company     Consumer Defensive        144.115     -0.0520
+   XOM         Exxon Mobil Corporation                 Energy        160.780     -0.0932
+   WMT                    Walmart Inc.     Consumer Defensive        124.740      0.0000
+   JNJ               Johnson & Johnson             Healthcare        244.190     -0.0082
+   UNH UnitedHealth Group Incorporated             Healthcare        273.960     -0.0255
+     V                       Visa Inc.     Financial Services        298.510     -0.0603
+   JPM            JPMorgan Chase & Co.     Financial Services        295.370      0.0593
+  TSLA                     Tesla, Inc.      Consumer Cyclical        381.320     -0.0131
+  META            Meta Platforms, Inc. Communication Services        579.190     -0.0121
+  NVDA              NVIDIA Corporation             Technology        175.800      0.0313
+  AMZN                Amazon.com, Inc.      Consumer Cyclical        210.570      0.0000
+ GOOGL                   Alphabet Inc. Communication Services        297.480      0.0370
+  MSFT           Microsoft Corporation             Technology        369.450      0.0406
+  AAPL                      Apple Inc.             Technology        255.690      0.0235
+[2026-04-02T07:43:29.632+0000] {financial_pipeline.py:55} INFO - Silver key pushed to XCom: silver/stocks/2026/04/02/stocks.parquet
+[2026-04-02T07:43:29.633+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-04-02T07:43:29.634+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T07:43:29.649+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=financial_data_pipeline, task_id=transform_silver, run_id=manual__2026-04-02T07:42:39.736951+00:00, execution_date=20260402T074239, start_date=20260402T074325, end_date=20260402T074329
+[2026-04-02T07:43:29.709+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T07:43:29.744+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T07:43:29.747+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

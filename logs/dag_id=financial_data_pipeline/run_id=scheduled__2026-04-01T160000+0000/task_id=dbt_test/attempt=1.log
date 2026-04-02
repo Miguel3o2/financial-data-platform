@@ -1,0 +1,57 @@
+[2026-04-02T07:44:22.065+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-02T07:44:22.116+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: financial_data_pipeline.dbt_test scheduled__2026-04-01T16:00:00+00:00 [queued]>
+[2026-04-02T07:44:22.130+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: financial_data_pipeline.dbt_test scheduled__2026-04-01T16:00:00+00:00 [queued]>
+[2026-04-02T07:44:22.132+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-04-02T07:44:22.152+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_test> on 2026-04-01 16:00:00+00:00
+[2026-04-02T07:44:22.166+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=413) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-02T07:44:22.168+0000] {standard_task_runner.py:63} INFO - Started process 415 to run task
+[2026-04-02T07:44:22.165+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'financial_data_pipeline', 'dbt_test', 'scheduled__2026-04-01T16:00:00+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/financial_pipeline.py', '--cfg-path', '/tmp/tmpcxyir7cm']
+[2026-04-02T07:44:22.169+0000] {standard_task_runner.py:91} INFO - Job 11: Subtask dbt_test
+[2026-04-02T07:44:22.269+0000] {task_command.py:426} INFO - Running <TaskInstance: financial_data_pipeline.dbt_test scheduled__2026-04-01T16:00:00+00:00 [running]> on host 380a94fb49c5
+[2026-04-02T07:44:22.425+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-engineer' AIRFLOW_CTX_DAG_ID='financial_data_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-04-01T16:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-01T16:00:00+00:00'
+[2026-04-02T07:44:22.427+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-02T07:44:22.444+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-04-02T07:44:22.446+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/dbt_project && dbt test --profiles-dir . --target dev']
+[2026-04-02T07:44:22.459+0000] {subprocess.py:86} INFO - Output:
+[2026-04-02T07:44:25.506+0000] {subprocess.py:93} INFO - [0m07:44:25  Running with dbt=1.11.7
+[2026-04-02T07:44:25.885+0000] {subprocess.py:93} INFO - [0m07:44:25  Registered adapter: postgres=1.10.0
+[2026-04-02T07:44:26.583+0000] {subprocess.py:93} INFO - [0m07:44:26  Found 4 models, 12 data tests, 465 macros
+[2026-04-02T07:44:26.589+0000] {subprocess.py:93} INFO - [0m07:44:26
+[2026-04-02T07:44:26.590+0000] {subprocess.py:93} INFO - [0m07:44:26  Concurrency: 1 threads (target='dev')
+[2026-04-02T07:44:26.592+0000] {subprocess.py:93} INFO - [0m07:44:26
+[2026-04-02T07:44:26.749+0000] {subprocess.py:93} INFO - [0m07:44:26  1 of 12 START test accepted_values_daily_movers_movement_category__strong_gainer__gainer__flat__loser__strong_loser  [RUN]
+[2026-04-02T07:44:26.862+0000] {subprocess.py:93} INFO - [0m07:44:26  1 of 12 PASS accepted_values_daily_movers_movement_category__strong_gainer__gainer__flat__loser__strong_loser  [[32mPASS[0m in 0.11s]
+[2026-04-02T07:44:26.867+0000] {subprocess.py:93} INFO - [0m07:44:26  2 of 12 START test accepted_values_price_analysis_market_cap_tier__mega_cap__large_cap__mid_cap__small_cap  [RUN]
+[2026-04-02T07:44:26.979+0000] {subprocess.py:93} INFO - [0m07:44:26  2 of 12 PASS accepted_values_price_analysis_market_cap_tier__mega_cap__large_cap__mid_cap__small_cap  [[32mPASS[0m in 0.11s]
+[2026-04-02T07:44:26.986+0000] {subprocess.py:93} INFO - [0m07:44:26  3 of 12 START test accepted_values_price_analysis_volume_category__very_high_volume__high_volume__normal_volume__low_volume  [RUN]
+[2026-04-02T07:44:27.070+0000] {subprocess.py:93} INFO - [0m07:44:27  3 of 12 PASS accepted_values_price_analysis_volume_category__very_high_volume__high_volume__normal_volume__low_volume  [[32mPASS[0m in 0.08s]
+[2026-04-02T07:44:27.076+0000] {subprocess.py:93} INFO - [0m07:44:27  4 of 12 START test accepted_values_sector_performance_sector_sentiment__bullish__bearish__neutral  [RUN]
+[2026-04-02T07:44:27.150+0000] {subprocess.py:93} INFO - [0m07:44:27  4 of 12 PASS accepted_values_sector_performance_sector_sentiment__bullish__bearish__neutral  [[32mPASS[0m in 0.07s]
+[2026-04-02T07:44:27.157+0000] {subprocess.py:93} INFO - [0m07:44:27  5 of 12 START test not_null_daily_movers_current_price ......................... [RUN]
+[2026-04-02T07:44:27.237+0000] {subprocess.py:93} INFO - [0m07:44:27  5 of 12 PASS not_null_daily_movers_current_price ............................... [[32mPASS[0m in 0.08s]
+[2026-04-02T07:44:27.243+0000] {subprocess.py:93} INFO - [0m07:44:27  6 of 12 START test not_null_daily_movers_pct_change ............................ [RUN]
+[2026-04-02T07:44:27.313+0000] {subprocess.py:93} INFO - [0m07:44:27  6 of 12 PASS not_null_daily_movers_pct_change .................................. [[32mPASS[0m in 0.07s]
+[2026-04-02T07:44:27.317+0000] {subprocess.py:93} INFO - [0m07:44:27  7 of 12 START test not_null_daily_movers_symbol ................................ [RUN]
+[2026-04-02T07:44:27.386+0000] {subprocess.py:93} INFO - [0m07:44:27  7 of 12 PASS not_null_daily_movers_symbol ...................................... [[32mPASS[0m in 0.07s]
+[2026-04-02T07:44:27.390+0000] {subprocess.py:93} INFO - [0m07:44:27  8 of 12 START test not_null_price_analysis_symbol .............................. [RUN]
+[2026-04-02T07:44:27.445+0000] {subprocess.py:93} INFO - [0m07:44:27  8 of 12 PASS not_null_price_analysis_symbol .................................... [[32mPASS[0m in 0.05s]
+[2026-04-02T07:44:27.450+0000] {subprocess.py:93} INFO - [0m07:44:27  9 of 12 START test not_null_sector_performance_sector .......................... [RUN]
+[2026-04-02T07:44:27.513+0000] {subprocess.py:93} INFO - [0m07:44:27  9 of 12 PASS not_null_sector_performance_sector ................................ [[32mPASS[0m in 0.06s]
+[2026-04-02T07:44:27.518+0000] {subprocess.py:93} INFO - [0m07:44:27  10 of 12 START test unique_daily_movers_symbol ................................. [RUN]
+[2026-04-02T07:44:27.594+0000] {subprocess.py:93} INFO - [0m07:44:27  10 of 12 PASS unique_daily_movers_symbol ....................................... [[32mPASS[0m in 0.07s]
+[2026-04-02T07:44:27.598+0000] {subprocess.py:93} INFO - [0m07:44:27  11 of 12 START test unique_price_analysis_symbol ............................... [RUN]
+[2026-04-02T07:44:27.673+0000] {subprocess.py:93} INFO - [0m07:44:27  11 of 12 PASS unique_price_analysis_symbol ..................................... [[32mPASS[0m in 0.07s]
+[2026-04-02T07:44:27.679+0000] {subprocess.py:93} INFO - [0m07:44:27  12 of 12 START test unique_sector_performance_sector ........................... [RUN]
+[2026-04-02T07:44:27.755+0000] {subprocess.py:93} INFO - [0m07:44:27  12 of 12 PASS unique_sector_performance_sector ................................. [[32mPASS[0m in 0.07s]
+[2026-04-02T07:44:27.782+0000] {subprocess.py:93} INFO - [0m07:44:27
+[2026-04-02T07:44:27.783+0000] {subprocess.py:93} INFO - [0m07:44:27  Finished running 12 data tests in 0 hours 0 minutes and 1.19 seconds (1.19s).
+[2026-04-02T07:44:27.872+0000] {subprocess.py:93} INFO - [0m07:44:27
+[2026-04-02T07:44:27.874+0000] {subprocess.py:93} INFO - [0m07:44:27  [32mCompleted successfully[0m
+[2026-04-02T07:44:27.875+0000] {subprocess.py:93} INFO - [0m07:44:27
+[2026-04-02T07:44:27.877+0000] {subprocess.py:93} INFO - [0m07:44:27  Done. PASS=12 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=12
+[2026-04-02T07:44:29.588+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-04-02T07:44:29.590+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-02T07:44:29.627+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=financial_data_pipeline, task_id=dbt_test, run_id=scheduled__2026-04-01T16:00:00+00:00, execution_date=20260401T160000, start_date=20260402T074422, end_date=20260402T074429
+[2026-04-02T07:44:29.678+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-04-02T07:44:29.707+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-02T07:44:29.710+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

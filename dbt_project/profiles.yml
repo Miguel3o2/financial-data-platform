@@ -1,0 +1,12 @@
+financial_dw:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: data-postgres
+      port: 5432
+      user: financeuser
+      password: financepass
+      dbname: financial_dw
+      schema: gold
+      threads: 1
