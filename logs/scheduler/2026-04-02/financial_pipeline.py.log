@@ -947,3 +947,108 @@
 [2026-04-02T07:46:33.651+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:46:33.651+0000] {dag.py:3096} INFO - Sync 1 DAGs
 [2026-04-02T07:46:33.682+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:46:33.681+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
 [2026-04-02T07:46:33.707+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.139 seconds
+[2026-04-02T07:47:03.773+0000] {processor.py:161} INFO - Started process (PID=458) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:47:03.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:47:03.776+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:47:03.775+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:47:03.798+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:47:03.836+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:47:03.835+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:47:03.863+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:47:03.862+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:47:03.885+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.122 seconds
+[2026-04-02T07:47:34.188+0000] {processor.py:161} INFO - Started process (PID=463) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:47:34.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:47:34.193+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:47:34.192+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:47:34.229+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:47:34.265+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:47:34.265+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:47:34.300+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:47:34.300+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:47:34.325+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.155 seconds
+[2026-04-02T07:48:04.449+0000] {processor.py:161} INFO - Started process (PID=468) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:48:04.450+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:48:04.452+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:48:04.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:48:04.473+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:48:04.513+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:48:04.512+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:48:04.541+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:48:04.541+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:48:04.563+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.125 seconds
+[2026-04-02T07:48:34.752+0000] {processor.py:161} INFO - Started process (PID=473) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:48:34.754+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:48:34.756+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:48:34.756+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:48:34.787+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:48:34.835+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:48:34.835+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:48:34.877+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:48:34.876+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:48:34.916+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.176 seconds
+[2026-04-02T07:49:05.116+0000] {processor.py:161} INFO - Started process (PID=478) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:49:05.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:49:05.120+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:49:05.120+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:49:05.147+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:49:05.191+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:49:05.190+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:49:05.231+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:49:05.230+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:49:05.257+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.150 seconds
+[2026-04-02T07:49:35.449+0000] {processor.py:161} INFO - Started process (PID=483) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:49:35.450+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:49:35.451+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:49:35.451+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:49:35.470+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:49:35.515+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:49:35.515+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:49:35.551+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:49:35.551+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:49:35.586+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.146 seconds
+[2026-04-02T07:50:05.767+0000] {processor.py:161} INFO - Started process (PID=488) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:50:05.768+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:50:05.770+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:50:05.769+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:50:05.794+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:50:05.833+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:50:05.832+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:50:05.865+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:50:05.865+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:50:05.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.136 seconds
+[2026-04-02T07:50:35.977+0000] {processor.py:161} INFO - Started process (PID=493) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:50:35.979+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:50:35.982+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:50:35.982+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:50:36.028+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:50:36.084+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:50:36.083+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:50:36.125+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:50:36.124+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:50:36.157+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.193 seconds
+[2026-04-02T07:51:06.276+0000] {processor.py:161} INFO - Started process (PID=498) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:51:06.277+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:51:06.280+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:51:06.279+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:51:06.304+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:51:06.346+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:51:06.346+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:51:06.377+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:51:06.377+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:51:06.413+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.146 seconds
+[2026-04-02T07:51:36.584+0000] {processor.py:161} INFO - Started process (PID=503) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:51:36.585+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:51:36.588+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:51:36.588+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:51:36.610+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:51:36.647+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:51:36.646+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:51:36.670+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:51:36.670+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:51:36.690+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.115 seconds
+[2026-04-02T07:52:07.106+0000] {processor.py:161} INFO - Started process (PID=508) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:52:07.107+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:52:07.109+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:52:07.108+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:52:07.137+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:52:07.184+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:52:07.184+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:52:07.222+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:52:07.221+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:52:07.246+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.151 seconds
+[2026-04-02T07:52:38.109+0000] {processor.py:161} INFO - Started process (PID=513) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:52:38.111+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:52:38.113+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:52:38.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:52:38.135+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:52:38.170+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:52:38.170+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:52:38.209+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:52:38.208+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:52:38.238+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.138 seconds
+[2026-04-02T07:53:08.377+0000] {processor.py:161} INFO - Started process (PID=518) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:53:08.378+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:53:08.379+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:53:08.379+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:53:08.401+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:53:08.440+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:53:08.440+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:53:08.467+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:53:08.467+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:53:08.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.128 seconds
+[2026-04-02T07:53:38.581+0000] {processor.py:161} INFO - Started process (PID=523) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:53:38.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:53:38.584+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:53:38.584+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:53:38.612+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:53:38.667+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:53:38.666+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:53:38.700+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:53:38.699+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:53:38.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.162 seconds
+[2026-04-02T07:54:08.988+0000] {processor.py:161} INFO - Started process (PID=528) to work on /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:54:08.990+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/financial_pipeline.py for tasks to queue
+[2026-04-02T07:54:08.995+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:54:08.994+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:54:09.081+0000] {processor.py:840} INFO - DAG(s) 'financial_data_pipeline' retrieved from /opt/airflow/dags/financial_pipeline.py
+[2026-04-02T07:54:09.176+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:54:09.176+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-04-02T07:54:09.239+0000] {logging_mixin.py:188} INFO - [2026-04-02T07:54:09.238+0000] {dag.py:3954} INFO - Setting next_dagrun for financial_data_pipeline to 2026-04-01 17:00:00+00:00, run_after=2026-04-02 09:00:00+00:00
+[2026-04-02T07:54:09.287+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/financial_pipeline.py took 0.319 seconds
