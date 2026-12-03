@@ -37,7 +37,6 @@ def get_s3_client():
 
 
 def get_engine():
-    # Detect whether running inside Docker or locally on Windows
     in_docker = os.path.exists("/.dockerenv")
     host      = "data-postgres" if in_docker else os.getenv("POSTGRES_HOST", "127.0.0.1")
     port      = "5432"          if in_docker else os.getenv("POSTGRES_PORT", "5433")

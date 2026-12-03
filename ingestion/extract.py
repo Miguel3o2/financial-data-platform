@@ -45,7 +45,6 @@ def extract_stock(symbol):
 
         if hist.empty:
             log.warning(f"  No intraday data for {symbol} — market may be closed")
-            # Fall back to previous close from info
             return {
                 "symbol":        symbol,
                 "company_name":  info.get("longName", ""),

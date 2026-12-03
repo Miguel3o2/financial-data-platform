@@ -62,11 +62,9 @@ def read_bronze_files(s3_client):
 def clean(df):
     """Clean, type-cast, and enrich the raw records."""
 
-    # Strip whitespace from strings
     for col in ["symbol", "company_name", "sector", "industry"]:
         df[col] = df[col].astype(str).str.strip()
 
-    # Coerce price columns — bad values become NaN
     for col in ["current_price", "open_price", "high_price", "low_price"]:
         df[col] = pd.to_numeric(df[col], errors="coerce")
 
@@ -74,19 +72,16 @@ def clean(df):
     df["market_cap"] = pd.to_numeric(df["market_cap"], errors="coerce").fillna(0).astype(int)
     df["pe_ratio"]   = pd.to_numeric(df["pe_ratio"],   errors="coerce")
 
-    # Drop rows with no valid price
     before = len(df)
     df = df.dropna(subset=["current_price"])
     df = df[df["current_price"] > 0]
     if len(df) < before:
         log.warning(f"  Dropped {before - len(df)} rows with invalid prices")
 
-    # Derived columns
     df["price_change"] = (df["current_price"] - df["open_price"]).round(4)
     df["pct_change"]   = ((df["price_change"] / df["open_price"]) * 100).round(4)
     df["price_range"]  = (df["high_price"] - df["low_price"]).round(4)
 
-    # Deduplicate — keep most recent snapshot per symbol
     df = df.sort_values("extracted_at", ascending=False)
     df = df.drop_duplicates(subset=["symbol"], keep="first")
 
